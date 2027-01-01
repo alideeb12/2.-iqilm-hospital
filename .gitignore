@@ -1,0 +1,6 @@
+﻿.env
+.env.*
+!.env.example
+js/ai-config.final.js
+js/ai-config.js.backup
+js/ai-config.js.bak
